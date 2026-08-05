@@ -54,7 +54,7 @@ input,textarea{outline:none}
 <div id="root"></div>
 <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
 <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
-<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone@7/babel.min.js"></script>
 <script type="text/babel" data-presets="react">
 const CFG={"slug": "risco-fornecedores-gov", "titulo": "Risco de Fornecedores", "vertical": "Governança", "descricao": "Avaliação de integridade e risco de fornecedores públicos. Cruza dados de sanções, processos e idoneidade com ML e análise de grafo.", "ia": ["Graph ML", "Risk Scoring", "NLP"], "demo": "credit", "fonte": "CEIS + CNEP + Transparência", "fonteUrl": "https://portaldatransparencia.gov.br", "kpis": [{"label": "Fornecedores", "value": "890K", "delta": ""}, {"label": "Alto risco", "value": "12K", "delta": ""}, {"label": "Sanções", "value": "cruzadas", "delta": ""}, {"label": "Precisão", "value": "95%", "delta": ""}], "chartType": "gauge", "chartLabel": "Score de Integridade", "series": [66.8, 72.1, 76.1, 78.1, 77.7, 75.0, 70.9, 66.4, 62.8, 61.0, 61.7, 64.6, 69.3, 82.7, 87.6, 90.8, 91.8, 90.3, 86.9, 82.4, 78.2, 75.3, 74.5, 76.2], "features": ["Score de integridade", "Cruzamento CEIS/CNEP", "Análise de vínculos (grafo)", "Due diligence automática"], "color": "#6366f1", "icon": "🏛️", "portfolioUrl": "https://jhondados.github.io/portfolio", "githubUser": "jhondados"};
 const {useState,useEffect,useRef,useMemo}=React;
