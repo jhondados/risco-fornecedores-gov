@@ -1,5 +1,7 @@
 # 🏛️ Risco de Fornecedores
 
+> 📚 **Study project · simulated data.** Built to explore the architecture and trade-offs; figures shown come from simulated scenarios, not from client results. Live demo: https://jhondados.github.io/portfolio/demos/risco-fornecedores-gov/
+
 > Avaliação de integridade e risco de fornecedores públicos. Cruza dados de sanções, processos e idoneidade com ML e análise de grafo.
 
 **🌐 Demo ao vivo (web app interativo):** https://jhondados.github.io/risco-fornecedores-gov/
